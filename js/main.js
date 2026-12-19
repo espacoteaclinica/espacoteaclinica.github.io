@@ -30,28 +30,63 @@
   window.addEventListener('scroll', updateHeaderState, { passive: true });
   updateHeaderState();
 
-  const observedSections = Array.from(document.querySelectorAll('main section[id], #equipe')).filter(
+  // Seções ligadas ao menu, em ordem de documento (#equipe fica aninhada em
+  // #especialidades e vem depois dela, então prevalece quando ambas valem).
+  const spySections = Array.from(document.querySelectorAll('main section[id], #equipe')).filter(
     (section) => navLinks.some((link) => link.getAttribute('href') === `#${section.id}`)
   );
 
-  if ('IntersectionObserver' in window && observedSections.length > 0) {
-    const sectionObserver = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
-          const activeHref = `#${entry.target.id}`;
-          navLinks.forEach((link) => {
-            link.classList.toggle('is-active', link.getAttribute('href') === activeHref);
-          });
-        });
-      },
-      {
-        rootMargin: '-35% 0px -55% 0px',
-        threshold: 0,
-      }
-    );
+  let currentSpyHref = null;
+  let spyFrame = null;
 
-    observedSections.forEach((section) => sectionObserver.observe(section));
+  function setActiveNav(href) {
+    if (href === currentSpyHref) return;
+    currentSpyHref = href;
+    navLinks.forEach((link) => {
+      const isActive = href !== null && link.getAttribute('href') === href;
+      link.classList.toggle('is-active', isActive);
+      if (isActive) {
+        link.setAttribute('aria-current', 'location');
+      } else {
+        link.removeAttribute('aria-current');
+      }
+    });
+  }
+
+  function updateScrollSpy() {
+    spyFrame = null;
+    // Linha de leitura logo abaixo do header fixo (~30% da viewport).
+    const headerBottom = header ? header.getBoundingClientRect().bottom : 0;
+    const line = headerBottom + window.innerHeight * 0.3;
+    let activeHref = null;
+
+    spySections.forEach((section) => {
+      const rect = section.getBoundingClientRect();
+      if (rect.top <= line && rect.bottom > line) {
+        activeHref = `#${section.id}`;
+      }
+    });
+
+    // No fim da página, a última seção curta (Trabalhe Conosco) assume o destaque.
+    const atBottom =
+      window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+    if (atBottom && spySections.length > 0) {
+      activeHref = `#${spySections[spySections.length - 1].id}`;
+    }
+
+    setActiveNav(activeHref);
+  }
+
+  function requestScrollSpy() {
+    if (spyFrame === null) {
+      spyFrame = window.requestAnimationFrame(updateScrollSpy);
+    }
+  }
+
+  if (spySections.length > 0) {
+    window.addEventListener('scroll', requestScrollSpy, { passive: true });
+    window.addEventListener('resize', requestScrollSpy);
+    updateScrollSpy();
   }
 
   /* ------------------------------------------------------------------------
@@ -107,6 +142,25 @@
         menuToggle.focus();
       }
     });
+
+    document.addEventListener('focusin', (event) => {
+      if (menuToggle.getAttribute('aria-expanded') !== 'true') return;
+      if (header && !header.contains(event.target)) {
+        setMenuOpen(false);
+      }
+    });
+
+    // Ao alargar a tela para o layout desktop, o menu mobile some via CSS:
+    // fecha também o estado para manter aria-expanded coerente.
+    const desktopQuery = window.matchMedia('(min-width: 960px)');
+    const closeOnDesktop = (event) => {
+      if (event.matches && menuToggle.getAttribute('aria-expanded') === 'true') {
+        setMenuOpen(false);
+      }
+    };
+    if (typeof desktopQuery.addEventListener === 'function') {
+      desktopQuery.addEventListener('change', closeOnDesktop);
+    }
   }
 
   /* ------------------------------------------------------------------------
@@ -273,6 +327,13 @@
     teamToggleBtn.addEventListener('click', () => {
       isTeamExpanded = !isTeamExpanded;
       renderTeam();
+      // Ao recolher a lista longa, evita que o usuário fique "perdido" abaixo da equipe.
+      if (!isTeamExpanded && teamSection && teamSection.getBoundingClientRect().top < 0) {
+        teamSection.scrollIntoView({
+          behavior: prefersReducedMotion ? 'auto' : 'smooth',
+          block: 'start',
+        });
+      }
     });
   }
 
