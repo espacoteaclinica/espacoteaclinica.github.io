@@ -426,8 +426,9 @@
             <div class="specialty-card__top">
               <div class="specialty-card__icon specialty-card__icon--purple" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 3a6 6 0 0 0-6 6c0 4 3 6.5 6 12 3-5.5 6-8 6-12a6 6 0 0 0-6-6Z"></path>
-                  <circle cx="12" cy="9" r="2.2"></circle>
+                  <line x1="12" y1="4" x2="12" y2="20"></line>
+                  <line x1="9.5" y1="20" x2="14.5" y2="20"></line>
+                  <path d="M5.5 6C5.5 11.2 8.2 14.5 12 14.5C15.8 14.5 18.5 11.2 18.5 6"></path>
                 </svg>
               </div>
               <span class="specialty-card__tag">Infantil e Adulto</span>
@@ -449,11 +450,8 @@
             <div class="specialty-card__top">
               <div class="specialty-card__icon specialty-card__icon--teal" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 22c4.97 0 9-4.03 9-9 0-4.42-3.58-8-8-8"></path>
-                  <path d="M3 13c0-4.42 3.58-8 8-8"></path>
-                  <path d="M12 2v4"></path>
-                  <circle cx="12" cy="13" r="3"></circle>
-                  <path d="m14.2 15.2 2.8 2.8"></path>
+                  <path d="M8 5.5h1.9a1.6 1.6 0 1 1 3.2 0H15a1 1 0 0 1 1 1v1.15a1.6 1.6 0 1 1 0 3.2V12a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V6.5a1 1 0 0 1 1-1Z"></path>
+                  <path d="M3.5 17h3.3l2 1.8a2.5 2.5 0 0 0 1.7.7h6a2 2 0 0 0 1.8-1.1l1.7-3a1.25 1.25 0 0 0-2-1.5l-2.2 2.1H11.5"></path>
                 </svg>
               </div>
             </div>
@@ -559,13 +557,13 @@
           </article>
         </div>
 
-        <!-- Subseção integrada: Nossa Equipe (12 profissionais) -->
+        <!-- Subseção integrada: Nossa Equipe (ordem alfabética A–Z) -->
         <div class="team-subsection" id="equipe" aria-labelledby="team-title">
           <header class="team-header reveal">
             <span class="eyebrow">Nossa Equipe</span>
             <h3 class="team-title" id="team-title">Quem acolhe e acompanha cada conquista</h3>
             <p class="section-lead">
-              Conheça os 12 profissionais que formam o Espaço TEA. Filtre por área ou explore a equipe completa.
+              Conheça os profissionais que formam o Espaço TEA. Filtre por área ou explore a equipe completa.
             </p>
           </header>
 
@@ -580,12 +578,12 @@
           </div>
 
           <p class="sr-only" id="team-status" aria-live="polite">
-            Exibindo 6 de 12 profissionais (um representante de cada especialidade).
+            Exibindo 6 de 12 profissionais em ordem alfabética.
           </p>
 
           <div class="team-grid reveal" id="team-grid">
-            <!-- 6 representantes iniciais (1 de cada especialidade) -->
-            <article class="team-card" data-specialty="psicologia" data-initial="true">
+            <!-- Profissionais ordenados estritamente de A–Z (pt-BR) -->
+            <article class="team-card" data-specialty="psicologia">
               <div class="team-card__avatar">
                 <img src="assets/equipe/ana-beatriz.jpg" alt="Ana Beatriz — Psicóloga no Espaço TEA" width="400" height="400" loading="lazy" decoding="async">
               </div>
@@ -593,15 +591,7 @@
               <p class="team-card__role">Psicóloga</p>
             </article>
 
-            <article class="team-card" data-specialty="fonoaudiologia" data-initial="true">
-              <div class="team-card__avatar">
-                <img src="assets/equipe/jessyka.jpg" alt="Jéssyka — Fonoaudióloga no Espaço TEA" width="400" height="400" loading="lazy" decoding="async">
-              </div>
-              <h4 class="team-card__name">Jéssyka</h4>
-              <p class="team-card__role">Fonoaudióloga</p>
-            </article>
-
-            <article class="team-card" data-specialty="terapia-ocupacional" data-initial="true">
+            <article class="team-card" data-specialty="terapia-ocupacional">
               <div class="team-card__avatar">
                 <img src="assets/equipe/beatriz.jpg" alt="Beatriz — Terapeuta Ocupacional no Espaço TEA" width="400" height="400" loading="lazy" decoding="async">
               </div>
@@ -609,7 +599,7 @@
               <p class="team-card__role">Terapeuta Ocupacional</p>
             </article>
 
-            <article class="team-card" data-specialty="neuropsicologia" data-initial="true">
+            <article class="team-card" data-specialty="neuropsicologia">
               <div class="team-card__avatar">
                 <img src="assets/equipe/fabricio.jpg" alt="Fabrício — Neuropsicólogo no Espaço TEA" width="400" height="400" loading="lazy" decoding="async">
               </div>
@@ -617,24 +607,15 @@
               <p class="team-card__role">Neuropsicólogo</p>
             </article>
 
-            <article class="team-card" data-specialty="neuropsicopedagogia" data-initial="true">
+            <article class="team-card" data-specialty="fonoaudiologia">
               <div class="team-card__avatar">
-                <img src="assets/equipe/martina.jpg" alt="Mártina — Neuropsicopedagoga no Espaço TEA" width="400" height="400" loading="lazy" decoding="async">
+                <img src="assets/equipe/jessyka.jpg" alt="Jéssyka — Fonoaudióloga no Espaço TEA" width="400" height="400" loading="lazy" decoding="async">
               </div>
-              <h4 class="team-card__name">Mártina</h4>
-              <p class="team-card__role">Neuropsicopedagoga</p>
+              <h4 class="team-card__name">Jéssyka</h4>
+              <p class="team-card__role">Fonoaudióloga</p>
             </article>
 
-            <article class="team-card" data-specialty="musicoterapia" data-initial="true">
-              <div class="team-card__avatar">
-                <img src="assets/equipe/paula.jpg" alt="Paula — Musicoterapeuta no Espaço TEA" width="400" height="400" loading="lazy" decoding="async">
-              </div>
-              <h4 class="team-card__name">Paula</h4>
-              <p class="team-card__role">Musicoterapeuta</p>
-            </article>
-
-            <!-- Demais 6 profissionais (exibidos ao expandir Todos ou ao filtrar a área) -->
-            <article class="team-card" data-specialty="fonoaudiologia" hidden>
+            <article class="team-card" data-specialty="fonoaudiologia">
               <div class="team-card__avatar">
                 <img src="assets/equipe/juliana.jpg" alt="Juliana — Fonoaudióloga no Espaço TEA" width="400" height="400" loading="lazy" decoding="async">
               </div>
@@ -642,7 +623,7 @@
               <p class="team-card__role">Fonoaudióloga</p>
             </article>
 
-            <article class="team-card" data-specialty="psicologia" hidden>
+            <article class="team-card" data-specialty="psicologia">
               <div class="team-card__avatar">
                 <img src="assets/equipe/laura.jpg" alt="Laura — Psicóloga no Espaço TEA" width="400" height="400" loading="lazy" decoding="async">
               </div>
@@ -656,6 +637,22 @@
               </div>
               <h4 class="team-card__name">Maria Laura</h4>
               <p class="team-card__role">Fonoaudióloga</p>
+            </article>
+
+            <article class="team-card" data-specialty="neuropsicopedagogia" hidden>
+              <div class="team-card__avatar">
+                <img src="assets/equipe/martina.jpg" alt="Mártina — Neuropsicopedagoga no Espaço TEA" width="400" height="400" loading="lazy" decoding="async">
+              </div>
+              <h4 class="team-card__name">Mártina</h4>
+              <p class="team-card__role">Neuropsicopedagoga</p>
+            </article>
+
+            <article class="team-card" data-specialty="musicoterapia" hidden>
+              <div class="team-card__avatar">
+                <img src="assets/equipe/paula.jpg" alt="Paula — Musicoterapeuta no Espaço TEA" width="400" height="400" loading="lazy" decoding="async">
+              </div>
+              <h4 class="team-card__name">Paula</h4>
+              <p class="team-card__role">Musicoterapeuta</p>
             </article>
 
             <article class="team-card" data-specialty="psicologia" hidden>

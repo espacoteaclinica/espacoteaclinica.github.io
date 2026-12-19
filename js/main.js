@@ -183,12 +183,23 @@
      ------------------------------------------------------------------------ */
   const teamSection = document.getElementById('equipe');
   const teamGrid = document.getElementById('team-grid');
-  const teamCards = Array.from(document.querySelectorAll('.team-card'));
+  const ptBrCollator = new Intl.Collator('pt-BR', { sensitivity: 'base' });
+  const teamCards = Array.from(document.querySelectorAll('.team-card')).sort((a, b) => {
+    const nameA = (a.querySelector('.team-card__name')?.textContent || '').trim();
+    const nameB = (b.querySelector('.team-card__name')?.textContent || '').trim();
+    return ptBrCollator.compare(nameA, nameB);
+  });
+
+  if (teamGrid && teamCards.length > 0) {
+    teamCards.forEach((card) => teamGrid.appendChild(card));
+  }
+
   const teamFilterButtons = Array.from(document.querySelectorAll('.team-filter'));
   const teamToggleBtn = document.getElementById('team-toggle-btn');
   const teamStatus = document.getElementById('team-status');
   const specialtyFilterLinks = Array.from(document.querySelectorAll('[data-filter-target]'));
 
+  const INITIAL_VISIBLE_COUNT = 6;
   const specialtyLabels = {
     todos: 'todas as especialidades',
     psicologia: 'Psicologia',
@@ -207,13 +218,12 @@
 
     let visibleCount = 0;
 
-    teamCards.forEach((card) => {
+    teamCards.forEach((card, index) => {
       const cardSpecialty = card.dataset.specialty;
-      const isInitial = card.dataset.initial === 'true';
 
       const shouldShow =
         currentTeamFilter === 'todos'
-          ? isTeamExpanded || isInitial
+          ? isTeamExpanded || index < INITIAL_VISIBLE_COUNT
           : cardSpecialty === currentTeamFilter;
 
       card.hidden = !shouldShow;
@@ -241,12 +251,12 @@
     if (teamStatus) {
       if (currentTeamFilter === 'todos') {
         teamStatus.textContent = isTeamExpanded
-          ? `Exibindo todos os ${visibleCount} profissionais da clínica.`
-          : `Exibindo ${visibleCount} de ${teamCards.length} profissionais (um representante de cada especialidade).`;
+          ? `Exibindo todos os ${visibleCount} profissionais da clínica em ordem alfabética.`
+          : `Exibindo ${visibleCount} de ${teamCards.length} profissionais em ordem alfabética.`;
       } else {
         const label = specialtyLabels[currentTeamFilter] || currentTeamFilter;
         const noun = visibleCount === 1 ? 'profissional' : 'profissionais';
-        teamStatus.textContent = `Exibindo ${visibleCount} ${noun} de ${label}.`;
+        teamStatus.textContent = `Exibindo ${visibleCount} ${noun} de ${label} em ordem alfabética.`;
       }
     }
   }
