@@ -30,7 +30,7 @@
   window.addEventListener('scroll', updateHeaderState, { passive: true });
   updateHeaderState();
 
-  const observedSections = Array.from(document.querySelectorAll('main section[id]')).filter(
+  const observedSections = Array.from(document.querySelectorAll('main section[id], #equipe')).filter(
     (section) => navLinks.some((link) => link.getAttribute('href') === `#${section.id}`)
   );
 
@@ -110,7 +110,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     4. Bloco interativo "O que acontece em 50 minutos de terapia?"
+     4. Bloco interativo "O que acontece em uma sessão de terapia?"
      ------------------------------------------------------------------------ */
   const therapyPillars = {
     comunicacao: {
@@ -179,7 +179,112 @@
   });
 
   /* ------------------------------------------------------------------------
-     5. Accordion acessível do FAQ
+     5. Nossa Equipe: filtros por especialidade e exibição compacta/expandida
+     ------------------------------------------------------------------------ */
+  const teamSection = document.getElementById('equipe');
+  const teamGrid = document.getElementById('team-grid');
+  const teamCards = Array.from(document.querySelectorAll('.team-card'));
+  const teamFilterButtons = Array.from(document.querySelectorAll('.team-filter'));
+  const teamToggleBtn = document.getElementById('team-toggle-btn');
+  const teamStatus = document.getElementById('team-status');
+  const specialtyFilterLinks = Array.from(document.querySelectorAll('[data-filter-target]'));
+
+  const specialtyLabels = {
+    todos: 'todas as especialidades',
+    psicologia: 'Psicologia',
+    fonoaudiologia: 'Fonoaudiologia',
+    'terapia-ocupacional': 'Terapia Ocupacional',
+    neuropsicologia: 'Neuropsicologia',
+    neuropsicopedagogia: 'Neuropsicopedagogia',
+    musicoterapia: 'Musicoterapia',
+  };
+
+  let currentTeamFilter = 'todos';
+  let isTeamExpanded = false;
+
+  function renderTeam() {
+    if (!teamGrid || teamCards.length === 0) return;
+
+    let visibleCount = 0;
+
+    teamCards.forEach((card) => {
+      const cardSpecialty = card.dataset.specialty;
+      const isInitial = card.dataset.initial === 'true';
+
+      const shouldShow =
+        currentTeamFilter === 'todos'
+          ? isTeamExpanded || isInitial
+          : cardSpecialty === currentTeamFilter;
+
+      card.hidden = !shouldShow;
+      if (shouldShow) {
+        visibleCount += 1;
+      }
+    });
+
+    teamGrid.classList.toggle('is-single', visibleCount === 1);
+    teamGrid.classList.toggle('is-few', visibleCount > 1 && visibleCount <= 2);
+
+    teamFilterButtons.forEach((btn) => {
+      btn.setAttribute('aria-pressed', String(btn.dataset.filter === currentTeamFilter));
+    });
+
+    if (teamToggleBtn) {
+      const showToggle = currentTeamFilter === 'todos';
+      teamToggleBtn.hidden = !showToggle;
+      teamToggleBtn.setAttribute('aria-expanded', String(isTeamExpanded));
+      teamToggleBtn.textContent = isTeamExpanded
+        ? 'Mostrar menos'
+        : 'Ver toda a equipe (12 profissionais)';
+    }
+
+    if (teamStatus) {
+      if (currentTeamFilter === 'todos') {
+        teamStatus.textContent = isTeamExpanded
+          ? `Exibindo todos os ${visibleCount} profissionais da clínica.`
+          : `Exibindo ${visibleCount} de ${teamCards.length} profissionais (um representante de cada especialidade).`;
+      } else {
+        const label = specialtyLabels[currentTeamFilter] || currentTeamFilter;
+        const noun = visibleCount === 1 ? 'profissional' : 'profissionais';
+        teamStatus.textContent = `Exibindo ${visibleCount} ${noun} de ${label}.`;
+      }
+    }
+  }
+
+  teamFilterButtons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const nextFilter = btn.dataset.filter || 'todos';
+      currentTeamFilter = nextFilter;
+      renderTeam();
+    });
+  });
+
+  if (teamToggleBtn) {
+    teamToggleBtn.addEventListener('click', () => {
+      isTeamExpanded = !isTeamExpanded;
+      renderTeam();
+    });
+  }
+
+  specialtyFilterLinks.forEach((trigger) => {
+    trigger.addEventListener('click', () => {
+      const targetFilter = trigger.dataset.filterTarget;
+      if (!targetFilter) return;
+      currentTeamFilter = targetFilter;
+      renderTeam();
+      if (teamSection) {
+        teamSection.scrollIntoView({
+          behavior: prefersReducedMotion ? 'auto' : 'smooth',
+          block: 'start',
+        });
+      }
+    });
+  });
+
+  renderTeam();
+
+  /* ------------------------------------------------------------------------
+     6. Accordion acessível do FAQ
      ------------------------------------------------------------------------ */
   const faqTriggers = Array.from(document.querySelectorAll('.faq-trigger'));
 
@@ -206,7 +311,7 @@
   });
 
   /* ------------------------------------------------------------------------
-     6. Revelação discreta das seções ao rolar
+     7. Revelação discreta das seções ao rolar
      ------------------------------------------------------------------------ */
   const revealItems = Array.from(document.querySelectorAll('.reveal'));
 

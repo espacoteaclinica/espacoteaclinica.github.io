@@ -713,7 +713,7 @@ h4 {
 .hero-card__marker-dot--amber { background-color: var(--amber); }
 
 /* ==========================================================================
-   Seção 2 — Nosso Jeito de Cuidar + 50 Minutos de Terapia
+   Seção 2 — Nosso Jeito de Cuidar + Uma Sessão de Terapia
    ========================================================================== */
 
 .pillars-grid {
@@ -779,7 +779,7 @@ h4 {
   line-height: 1.65;
 }
 
-/* Bloco interativo "O que acontece em 50 minutos de terapia?" */
+/* Bloco interativo "O que acontece em uma sessão de terapia?" */
 .therapy-showcase {
   position: relative;
   background-color: var(--purple-rich);
@@ -1070,8 +1070,175 @@ h4 {
   color: var(--text-body);
 }
 
+.specialty-card__action {
+  margin-top: auto;
+  padding-top: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  align-self: flex-start;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--teal-action);
+  transition: color var(--t-fast), gap var(--t-fast);
+}
+
+.specialty-card__action svg {
+  width: 15px;
+  height: 15px;
+  transition: transform var(--t-fast);
+}
+
+.specialty-card__action:hover {
+  color: var(--teal-action-hover);
+}
+
+.specialty-card__action:hover svg {
+  transform: translateX(3px);
+}
+
+/* Subseção Nossa Equipe */
+.team-subsection {
+  margin-top: 64px;
+  padding-top: 56px;
+  border-top: 1px solid var(--border-soft);
+  scroll-margin-top: calc(var(--header-height) + 16px);
+}
+
+.team-header {
+  max-width: 640px;
+  margin: 0 auto 28px;
+  text-align: center;
+}
+
+.team-title {
+  font-size: clamp(1.5rem, 3.4vw, 2.1rem);
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+.team-filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 0 auto 32px;
+  max-width: 1080px;
+}
+
+.team-filter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 8px 14px;
+  border-radius: var(--radius-pill);
+  background-color: var(--bg-white);
+  border: 1px solid var(--border-soft);
+  color: var(--purple-deep);
+  font-size: 0.875rem;
+  font-weight: 700;
+  box-shadow: var(--shadow-sm);
+  transition: background-color var(--t-fast), color var(--t-fast), border-color var(--t-fast), transform var(--t-fast), box-shadow var(--t-fast);
+}
+
+.team-filter:hover {
+  background-color: var(--bg-soft);
+  border-color: var(--border-strong);
+  transform: translateY(-1px);
+}
+
+.team-filter[aria-pressed="true"] {
+  background-color: var(--teal-action);
+  border-color: var(--teal-action);
+  color: #FFFFFF;
+  box-shadow: 0 6px 16px rgba(0, 125, 130, 0.22);
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  max-width: 960px;
+  margin-inline: auto;
+}
+
+.team-grid.is-single {
+  grid-template-columns: minmax(0, 240px);
+  justify-content: center;
+}
+
+.team-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background-color: var(--bg-white);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-lg);
+  padding: 22px 14px 20px;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--t-med), box-shadow var(--t-med), border-color var(--t-med);
+}
+
+.team-card[hidden] {
+  display: none;
+}
+
+.team-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--border-strong);
+}
+
+.team-card__avatar {
+  width: 108px;
+  height: 108px;
+  padding: 4px;
+  border-radius: 50%;
+  background-color: var(--bg-white);
+  border: 2px solid rgba(122, 92, 164, 0.22);
+  box-shadow: 0 6px 18px rgba(61, 36, 99, 0.08);
+  margin-bottom: 14px;
+  flex-shrink: 0;
+}
+
+.team-card__avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.team-card__name {
+  font-family: var(--font-heading);
+  font-size: 1.03125rem;
+  font-weight: 800;
+  color: var(--purple-deep);
+  line-height: 1.25;
+  margin-bottom: 4px;
+}
+
+.team-card__role {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--teal-action);
+  line-height: 1.35;
+}
+
+.team-actions {
+  margin-top: 28px;
+  display: flex;
+  justify-content: center;
+}
+
+.team-actions [hidden] {
+  display: none;
+}
+
 .specialties-cta {
-  margin-top: 40px;
+  margin-top: 52px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1516,6 +1683,35 @@ h4 {
   .specialties-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 24px;
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .team-grid.is-few,
+  .team-grid.is-single {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 280px));
+    justify-content: center;
+  }
+
+  .team-card {
+    padding: 28px 20px 24px;
+  }
+
+  .team-card__avatar {
+    width: 132px;
+    height: 132px;
+    margin-bottom: 16px;
+  }
+
+  .team-card__name {
+    font-size: 1.125rem;
+  }
+
+  .team-card__role {
+    font-size: 0.875rem;
   }
 
   .therapy-showcase {
