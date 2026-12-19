@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Espaço TEA | Clínica de Desenvolvimento Humano em Pedro Leopoldo - MG</title>
+  <meta name="description" content="Clínica multidisciplinar em Pedro Leopoldo - MG com Psicologia (infantil e adulto), Terapia Ocupacional, Fonoaudiologia, Neuropsicopedagogia, Musicoterapia e Neuropsicologia. Cuidado acolhedor e humanizado. Agende pelo WhatsApp.">
+  <meta name="theme-color" content="#7A5CA4">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://espacoteaclinica.github.io/">
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+
+  <!-- Open Graph / WhatsApp / Instagram -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Espaço TEA | Clínica de Desenvolvimento Humano">
+  <meta property="og:title" content="Espaço TEA | Clínica de Desenvolvimento Humano em Pedro Leopoldo - MG">
+  <meta property="og:description" content="Equipe multidisciplinar com cuidado acolhedor e humanizado para crianças, adolescentes e adultos no Centro de Pedro Leopoldo - MG. Converse com a gente pelo WhatsApp.">
+  <meta property="og:url" content="https://espacoteaclinica.github.io/">
+  <meta property="og:image" content="https://espacoteaclinica.github.io/assets/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Espaço TEA — Clínica de Desenvolvimento Humano em Pedro Leopoldo - MG">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Espaço TEA | Clínica de Desenvolvimento Humano em Pedro Leopoldo - MG">
+  <meta name="twitter:description" content="Psicologia (infantil e adulto), Terapia Ocupacional, Fonoaudiologia, Neuropsicopedagogia, Musicoterapia e Neuropsicologia em Pedro Leopoldo - MG.">
+  <meta name="twitter:image" content="https://espacoteaclinica.github.io/assets/og-image.png">
+
+  <!-- Fontes Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Marca JS habilitado antes da pintura para evitar flash em .reveal -->
+  <script>document.documentElement.classList.add('js');</script>
+
+  <!-- Dados estruturados (SEO Local) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["MedicalClinic", "LocalBusiness"],
+    "name": "Espaço TEA | Clínica de Desenvolvimento Humano",
+    "description": "Clínica multidisciplinar em Pedro Leopoldo - MG com atendimento humanizado para crianças, adolescentes e adultos.",
+    "url": "https://espacoteaclinica.github.io/",
+    "logo": "https://espacoteaclinica.github.io/assets/logo-espaco-tea.png",
+    "image": "https://espacoteaclinica.github.io/assets/og-image.png",
+    "telephone": "+55-31-99580-7949",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "R. Ninico Barbabela, 4 - Centro",
+      "addressLocality": "Pedro Leopoldo",
+      "addressRegion": "MG",
+      "postalCode": "33250-120",
+      "addressCountry": "BR"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Pedro Leopoldo"
+    },
+    "sameAs": [
+      "https://instagram.com/espacoteaclinica"
+    ],
+    "availableService": [
+      { "@type": "MedicalTherapy", "name": "Psicologia (Infantil e Adulto)" },
+      { "@type": "MedicalTherapy", "name": "Terapia Ocupacional" },
+      { "@type": "MedicalTherapy", "name": "Fonoaudiologia" },
+      { "@type": "MedicalTherapy", "name": "Neuropsicopedagogia" },
+      { "@type": "MedicalTherapy", "name": "Musicoterapia" },
+      { "@type": "MedicalTherapy", "name": "Neuropsicologia" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo</a>
+
+  <!-- Header fixo -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Espaço TEA — voltar ao início">
+        <img class="brand__logo" src="assets/logo-emblem.png" alt="Emblema do Espaço TEA" width="44" height="44">
+        <span class="brand__text">
+          <span class="brand__name">Espaço TEA</span>
+          <span class="brand__tagline">Clínica de Desenvolvimento Humano</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a class="desktop-nav__link" href="#nosso-cuidado">Nosso Cuidado</a>
+        <a class="desktop-nav__link" href="#especialidades">Especialidades</a>
+        <a class="desktop-nav__link" href="#duvidas">Dúvidas</a>
+        <a class="desktop-nav__link" href="#contato">Onde Estamos</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          class="btn btn--primary btn--sm header-whatsapp"
+          id="header-whatsapp-cta"
+          href="https://wa.me/5531995807949"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.79h-.01c-1.77 0-3.5-.48-5.02-1.38l-.36-.21-3.73.98 1-3.64-.24-.37A9.86 9.86 0 0 1 2.18 12c0-5.44 4.43-9.87 9.88-9.87 2.64 0 5.12 1.03 6.98 2.9a9.8 9.8 0 0 1 2.89 6.98c0 5.44-4.43 9.78-9.88 9.78m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.48-8.41"/>
+          </svg>
+          <span>WhatsApp</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="mobile-menu-toggle"
+          type="button"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <svg class="menu-toggle__icon menu-toggle__open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+          <svg class="menu-toggle__icon menu-toggle__close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile -->
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Navegação mobile" hidden>
+      <ul class="mobile-nav__list">
+        <li><a class="mobile-nav__link" href="#nosso-cuidado">Nosso Cuidado</a></li>
+        <li><a class="mobile-nav__link" href="#especialidades">Especialidades</a></li>
+        <li><a class="mobile-nav__link" href="#duvidas">Dúvidas Frequentes</a></li>
+        <li><a class="mobile-nav__link" href="#contato">Onde Estamos</a></li>
+        <li><a class="mobile-nav__link" href="#trabalhe-conosco">Faça parte da equipe</a></li>
+      </ul>
+      <a
+        class="btn btn--primary mobile-nav__cta"
+        href="https://wa.me/5531995807949"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.79h-.01c-1.77 0-3.5-.48-5.02-1.38l-.36-.21-3.73.98 1-3.64-.24-.37A9.86 9.86 0 0 1 2.18 12c0-5.44 4.43-9.87 9.88-9.87 2.64 0 5.12 1.03 6.98 2.9a9.8 9.8 0 0 1 2.89 6.98c0 5.44-4.43 9.78-9.88 9.78m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.48-8.41"/>
+        </svg>
+        <span>Conversar no WhatsApp</span>
+      </a>
+    </nav>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- Seção 1: Hero -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero__blob hero__blob--sky" aria-hidden="true"></div>
+      <div class="hero__blob hero__blob--rose" aria-hidden="true"></div>
+      <div class="hero__blob hero__blob--amber" aria-hidden="true"></div>
+      <div class="hero__blob hero__blob--lilac" aria-hidden="true"></div>
+
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="hero__eyebrow">Clínica de Desenvolvimento Humano · Pedro Leopoldo - MG</p>
+          <h1 class="hero__title" id="hero-title">
+            Cuidado acolhedor no ritmo de
+            <span class="hero__title-accent">
+              cada pessoa.
+              <svg class="hero__underline" viewBox="0 0 220 12" fill="none" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M2 8.5C58 2.5 148 2 218 8.5" stroke="#1CB0B6" stroke-width="4" stroke-linecap="round"></path>
+              </svg>
+            </span>
+          </h1>
+          <p class="hero__description">
+            Atendimento multidisciplinar para crianças, adolescentes e adultos, unindo escuta próxima às famílias e um trabalho técnico humanizado focado em vínculo, comunicação, autonomia e qualidade de vida.
+          </p>
+
+          <div class="hero__actions">
+            <a
+              class="btn btn--primary"
+              id="hero-whatsapp-cta"
+              href="https://wa.me/5531995807949"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.79h-.01c-1.77 0-3.5-.48-5.02-1.38l-.36-.21-3.73.98 1-3.64-.24-.37A9.86 9.86 0 0 1 2.18 12c0-5.44 4.43-9.87 9.88-9.87 2.64 0 5.12 1.03 6.98 2.9a9.8 9.8 0 0 1 2.89 6.98c0 5.44-4.43 9.78-9.88 9.78m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.48-8.41"/>
+              </svg>
+              <span>Conversar no WhatsApp</span>
+            </a>
+
+            <a
+              class="btn btn--secondary"
+              id="hero-instagram-cta"
+              href="https://instagram.com/espacoteaclinica"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              <span>Acompanhar no Instagram</span>
+            </a>
+          </div>
+
+          <ul class="hero__trust" aria-label="Destaques da clínica">
+            <li class="hero__trust-item">
+              <span class="hero__trust-dot" aria-hidden="true"></span>
+              <span>6 especialidades integradas</span>
+            </li>
+            <li class="hero__trust-item">
+              <span class="hero__trust-dot" aria-hidden="true"></span>
+              <span>Infantil e Adulto</span>
+            </li>
+            <li class="hero__trust-item">
+              <span class="hero__trust-dot" aria-hidden="true"></span>
+              <span>Centro, Pedro Leopoldo - MG</span>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="hero-card reveal" aria-label="Boas-vindas às famílias">
+          <div class="hero-card__logo-wrap">
+            <img
+              class="hero-card__logo"
+              src="assets/logo-espaco-tea.png"
+              alt="Logo oficial do Espaço TEA | Clínica de Desenvolvimento Humano"
+              width="800"
+              height="663"
+            >
+          </div>
+          <p class="hero-card__quote">
+            Você não precisa chegar com tudo definido. Nossa equipe acolhe a família, escuta suas dúvidas e orienta o melhor caminho com carinho e clareza.
+          </p>
+          <div class="hero-card__divider" aria-hidden="true"></div>
+          <ul class="hero-card__markers">
+            <li class="hero-card__marker">
+              <span class="hero-card__marker-dot hero-card__marker-dot--teal" aria-hidden="true"></span>
+              <span>Escuta à família</span>
+            </li>
+            <li class="hero-card__marker">
+              <span class="hero-card__marker-dot hero-card__marker-dot--rose" aria-hidden="true"></span>
+              <span>Equipe integrada</span>
+            </li>
+            <li class="hero-card__marker">
+              <span class="hero-card__marker-dot hero-card__marker-dot--amber" aria-hidden="true"></span>
+              <span>Cuidado humanizado</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Seção 2: Nosso Jeito de Cuidar -->
+    <section class="section section--white" id="nosso-cuidado" aria-labelledby="care-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="eyebrow">Nosso Jeito de Cuidar</span>
+          <h2 class="section-title" id="care-title">Desenvolvimento não é linha reta. É encontro, escuta e constância.</h2>
+          <p class="section-lead">
+            Cada pessoa tem sua própria história, seu tempo e suas descobertas. Por isso, construímos um espaço leve, seguro e humano — longe da estética fria e distante — onde a técnica caminha lado a lado com o afeto.
+          </p>
+        </header>
+
+        <div class="pillars-grid">
+          <article class="pillar-card reveal">
+            <div class="pillar-card__icon pillar-card__icon--rose" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path>
+              </svg>
+            </div>
+            <h3 class="pillar-card__title">Cuidado que inclui a família</h3>
+            <p class="pillar-card__text">
+              Pais e responsáveis são parte essencial do processo. Mantemos diálogo aberto e acolhedor para que o cuidado também faça sentido na rotina de casa.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-card__icon pillar-card__icon--sky" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <path d="m9 12 2 2 4-4"></path>
+              </svg>
+            </div>
+            <h3 class="pillar-card__title">Previsibilidade e segurança</h3>
+            <p class="pillar-card__text">
+              Saber o que vai acontecer reduz incertezas, facilita transições e ajuda cada paciente a se preparar para novas experiências com mais tranquilidade.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-card__icon pillar-card__icon--teal" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3 class="pillar-card__title">Equipe integrada e humana</h3>
+            <p class="pillar-card__text">
+              Nossas seis áreas conversam entre si de forma contínua, olhando para a pessoa como um todo — e não apenas para uma dificuldade isolada.
+            </p>
+          </article>
+        </div>
+
+        <!-- Destaque interativo: O que acontece em 50 minutos de terapia? -->
+        <div class="therapy-showcase reveal" aria-labelledby="therapy-title">
+          <div class="therapy-showcase__header">
+            <span class="therapy-showcase__eyebrow">Por trás de cada encontro</span>
+            <h3 class="therapy-showcase__title" id="therapy-title">O que acontece em 50 minutos de terapia?</h3>
+            <p class="therapy-showcase__subtitle">A brincadeira é só a parte que todo mundo enxerga.</p>
+          </div>
+
+          <div class="therapy-surface">
+            <span class="therapy-surface__label">O que se vê na superfície</span>
+            <div class="therapy-surface__chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="4"></rect>
+                <circle cx="8.5" cy="8.5" r="1.2" fill="currentColor"></circle>
+                <circle cx="15.5" cy="8.5" r="1.2" fill="currentColor"></circle>
+                <circle cx="12" cy="12" r="1.2" fill="currentColor"></circle>
+                <circle cx="8.5" cy="15.5" r="1.2" fill="currentColor"></circle>
+                <circle cx="15.5" cy="15.5" r="1.2" fill="currentColor"></circle>
+              </svg>
+              <span>Brincadeiras</span>
+            </div>
+          </div>
+
+          <svg class="therapy-wave" viewBox="0 0 1200 40" preserveAspectRatio="none" fill="none" aria-hidden="true">
+            <path d="M0 20 Q150 2 300 20 T600 20 T900 20 T1200 20" stroke="#7CE7EC" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round"></path>
+            <path d="M0 28 Q150 14 300 28 T600 28 T900 28 T1200 28" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1.5" stroke-linecap="round"></path>
+          </svg>
+
+          <p class="therapy-depth-label">Toque em um pilar para ver o trabalho técnico abaixo da superfície:</p>
+
+          <div class="therapy-tabs" role="group" aria-label="Pilares técnicos da terapia">
+            <button class="therapy-tab" type="button" data-pillar="comunicacao" aria-pressed="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
+              <span>Comunicação</span>
+            </button>
+
+            <button class="therapy-tab" type="button" data-pillar="atencao" aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"></circle>
+                <circle cx="12" cy="12" r="3"></circle>
+                <line x1="12" y1="3" x2="12" y2="5"></line>
+                <line x1="12" y1="19" x2="12" y2="21"></line>
+                <line x1="3" y1="12" x2="5" y2="12"></line>
+                <line x1="19" y1="12" x2="21" y2="12"></line>
+              </svg>
+              <span>Atenção compartilhada</span>
+            </button>
+
+            <button class="therapy-tab" type="button" data-pillar="linguagem" aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path>
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                <line x1="12" y1="19" x2="12" y2="22"></line>
+              </svg>
+              <span>Linguagem</span>
+            </button>
+
+            <button class="therapy-tab" type="button" data-pillar="vinculo" aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path>
+              </svg>
+              <span>Vínculo</span>
+            </button>
+
+            <button class="therapy-tab" type="button" data-pillar="autonomia" aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+              <span>Autonomia</span>
+            </button>
+
+            <button class="therapy-tab" type="button" data-pillar="motora" aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 11V6a2 2 0 0 0-4 0v4"></path>
+                <path d="M14 10V4a2 2 0 0 0-4 0v6"></path>
+                <path d="M10 10.5V6a2 2 0 0 0-4 0v8"></path>
+                <path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"></path>
+              </svg>
+              <span>Coordenação motora</span>
+            </button>
+          </div>
+
+          <div class="therapy-panel" id="therapy-pillar-panel" aria-live="polite">
+            <h4 class="therapy-panel__title" id="therapy-pillar-title">Comunicação</h4>
+            <p class="therapy-panel__text" id="therapy-pillar-text">
+              Cada gesto, olhar, som ou palavra é acolhido e ampliado. Criamos oportunidades reais de troca para que expressar desejos, escolhas e sentimentos fique cada vez mais natural e possível.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 3: Especialidades -->
+    <section class="section section--lilac" id="especialidades" aria-labelledby="specialties-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="eyebrow">Equipe Multidisciplinar</span>
+          <h2 class="section-title" id="specialties-title">Seis áreas que caminham juntas pelo seu desenvolvimento</h2>
+          <p class="section-lead">
+            Trabalhamos de forma integrada para oferecer um acompanhamento completo, respeitando as necessidades de cada fase da vida.
+          </p>
+        </header>
+
+        <div class="specialties-grid">
+          <article class="specialty-card reveal">
+            <div class="specialty-card__top">
+              <div class="specialty-card__icon specialty-card__icon--purple" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3a6 6 0 0 0-6 6c0 4 3 6.5 6 12 3-5.5 6-8 6-12a6 6 0 0 0-6-6Z"></path>
+                  <circle cx="12" cy="9" r="2.2"></circle>
+                </svg>
+              </div>
+              <span class="specialty-card__tag">Infantil e Adulto</span>
+            </div>
+            <h3 class="specialty-card__title">Psicologia</h3>
+            <p class="specialty-card__text">
+              Escuta acolhedora para emoções, comportamento, vínculos e regulação emocional — apoiando crianças, adolescentes, adultos e suas famílias em diferentes momentos da vida.
+            </p>
+          </article>
+
+          <article class="specialty-card reveal">
+            <div class="specialty-card__top">
+              <div class="specialty-card__icon specialty-card__icon--teal" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22c4.97 0 9-4.03 9-9 0-4.42-3.58-8-8-8"></path>
+                  <path d="M3 13c0-4.42 3.58-8 8-8"></path>
+                  <path d="M12 2v4"></path>
+                  <circle cx="12" cy="13" r="3"></circle>
+                  <path d="m14.2 15.2 2.8 2.8"></path>
+                </svg>
+              </div>
+            </div>
+            <h3 class="specialty-card__title">Terapia Ocupacional</h3>
+            <p class="specialty-card__text">
+              Mais autonomia nas atividades do dia a dia, integração sensorial, coordenação motora e adaptação da rotina para que cada pessoa participe com mais conforto do seu mundo.
+            </p>
+          </article>
+
+          <article class="specialty-card reveal">
+            <div class="specialty-card__top">
+              <div class="specialty-card__icon specialty-card__icon--sky" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+              </div>
+            </div>
+            <h3 class="specialty-card__title">Fonoaudiologia</h3>
+            <p class="specialty-card__text">
+              Estímulo à comunicação verbal e não verbal, linguagem, fala e interação social — respeitando cada forma de se expressar e fortalecendo a troca com a família.
+            </p>
+          </article>
+
+          <article class="specialty-card reveal">
+            <div class="specialty-card__top">
+              <div class="specialty-card__icon specialty-card__icon--amber" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                </svg>
+              </div>
+            </div>
+            <h3 class="specialty-card__title">Neuropsicopedagogia</h3>
+            <p class="specialty-card__text">
+              Olhar atento aos processos de aprendizagem, atenção, memória e funções executivas, construindo estratégias personalizadas para a escola e para o cotidiano.
+            </p>
+          </article>
+
+          <article class="specialty-card reveal">
+            <div class="specialty-card__top">
+              <div class="specialty-card__icon specialty-card__icon--rose" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 18V5l12-2v13"></path>
+                  <circle cx="6" cy="18" r="3"></circle>
+                  <circle cx="18" cy="16" r="3"></circle>
+                </svg>
+              </div>
+            </div>
+            <h3 class="specialty-card__title">Musicoterapia</h3>
+            <p class="specialty-card__text">
+              A música como ponte sensível de expressão, vínculo, escuta e ritmo. Uma forma acolhedora e prazerosa de favorecer a comunicação e a regulação emocional.
+            </p>
+          </article>
+
+          <article class="specialty-card reveal">
+            <div class="specialty-card__top">
+              <div class="specialty-card__icon specialty-card__icon--purple" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 1.98-3A2.5 2.5 0 0 1 9.5 2Z"></path>
+                  <path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-1.98-3A2.5 2.5 0 0 0 14.5 2Z"></path>
+                </svg>
+              </div>
+            </div>
+            <h3 class="specialty-card__title">Neuropsicologia</h3>
+            <p class="specialty-card__text">
+              Avaliação cuidadosa e compreensão aprofundada do funcionamento cognitivo, emocional e comportamental para orientar diagnósticos e planos de cuidado mais assertivos.
+            </p>
+          </article>
+        </div>
+
+        <div class="specialties-cta reveal">
+          <p class="specialties-cta__text">
+            Não tem certeza de qual atendimento faz mais sentido agora? Conte pra gente o que você está observando e nossa equipe orienta o primeiro passo.
+          </p>
+          <a
+            class="btn btn--outline-teal"
+            href="https://wa.me/5531995807949"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>Tirar dúvida no WhatsApp</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 4: Dúvidas Frequentes (FAQ) -->
+    <section class="section section--white" id="duvidas" aria-labelledby="faq-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="eyebrow">Dúvidas Frequentes</span>
+          <h2 class="section-title" id="faq-title">Perguntas comuns de quem está chegando</h2>
+          <p class="section-lead">
+            Reunimos respostas diretas e acolhedoras para ajudar sua família a dar o primeiro passo com tranquilidade.
+          </p>
+        </header>
+
+        <div class="faq-list reveal">
+          <div class="faq-item is-open">
+            <h3>
+              <button class="faq-trigger" id="faq-btn-1" type="button" aria-expanded="true" aria-controls="faq-panel-1">
+                <span>Qual atendimento meu filho precisa?</span>
+                <span class="faq-trigger__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__content">
+                  Podem ficar tranquilos, a nossa equipe conversa com a família e indica o melhor caminho.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button class="faq-trigger" id="faq-btn-2" type="button" aria-expanded="false" aria-controls="faq-panel-2">
+                <span>Os pais podem acompanhar as sessões?</span>
+                <span class="faq-trigger__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__content">
+                  Podem! A participação da família é muito importante. A gente combina tudo com carinho.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button class="faq-trigger" id="faq-btn-3" type="button" aria-expanded="false" aria-controls="faq-panel-3">
+                <span>A terapia é só dentro da sala?</span>
+                <span class="faq-trigger__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__content">
+                  Nem sempre! Muitas vezes é brincando, em vários espaços da clínica.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button class="faq-trigger" id="faq-btn-4" type="button" aria-expanded="false" aria-controls="faq-panel-4">
+                <span>Meu bebê ainda é pequeno. Já posso procurar ajuda?</span>
+                <span class="faq-trigger__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__content">
+                  Pode! Se tiver dúvida sobre o desenvolvimento, converse com um profissional. Quanto antes a família recebe orientação, melhor.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-cta reveal">
+          <p class="faq-cta__text">Ficou com alguma outra dúvida? Vamos conversar com calma pelo WhatsApp.</p>
+          <a
+            class="btn btn--primary"
+            href="https://wa.me/5531995807949"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.79h-.01c-1.77 0-3.5-.48-5.02-1.38l-.36-.21-3.73.98 1-3.64-.24-.37A9.86 9.86 0 0 1 2.18 12c0-5.44 4.43-9.87 9.88-9.87 2.64 0 5.12 1.03 6.98 2.9a9.8 9.8 0 0 1 2.89 6.98c0 5.44-4.43 9.78-9.88 9.78m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.48-8.41"/>
+            </svg>
+            <span>Falar com a equipe</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 5: Onde Estamos e Contato -->
+    <section class="section section--lilac" id="contato" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="eyebrow">Onde Estamos</span>
+          <h2 class="section-title" id="contact-title">Venha nos conhecer!</h2>
+          <div class="accent-rule" aria-hidden="true"></div>
+          <p class="section-lead">
+            Estamos em localização central em Pedro Leopoldo - MG, prontos para receber você e sua família com acolhimento.
+          </p>
+        </header>
+
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <div class="contact-block">
+              <div class="contact-block__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div>
+                <span class="contact-block__label">Endereço</span>
+                <p class="contact-block__value">R. Ninico Barbabela, 4 - Centro<br>Pedro Leopoldo - MG, 33250-120</p>
+              </div>
+            </div>
+
+            <div class="contact-divider" aria-hidden="true"></div>
+
+            <div class="contact-block">
+              <div class="contact-block__icon contact-block__icon--teal" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </div>
+              <div>
+                <span class="contact-block__label">Horário de atendimento</span>
+                <p class="contact-block__value">Disponível mediante consulta pelo WhatsApp</p>
+              </div>
+            </div>
+
+            <div class="contact-divider" aria-hidden="true"></div>
+
+            <div class="contact-block">
+              <div class="contact-block__icon contact-block__icon--teal" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.79h-.01c-1.77 0-3.5-.48-5.02-1.38l-.36-.21-3.73.98 1-3.64-.24-.37A9.86 9.86 0 0 1 2.18 12c0-5.44 4.43-9.87 9.88-9.87 2.64 0 5.12 1.03 6.98 2.9a9.8 9.8 0 0 1 2.89 6.98c0 5.44-4.43 9.78-9.88 9.78m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.48-8.41"/>
+                </svg>
+              </div>
+              <div>
+                <span class="contact-block__label">WhatsApp</span>
+                <p class="contact-block__value">
+                  <a class="contact-block__link" href="https://wa.me/5531995807949" target="_blank" rel="noopener noreferrer">(31) 99580-7949</a>
+                </p>
+                <span class="contact-block__hint">Agendamentos e orientações iniciais</span>
+              </div>
+            </div>
+
+            <div class="contact-block">
+              <div class="contact-block__icon contact-block__icon--rose" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+              </div>
+              <div>
+                <span class="contact-block__label">Instagram</span>
+                <p class="contact-block__value">
+                  <a class="contact-block__link" href="https://instagram.com/espacoteaclinica" target="_blank" rel="noopener noreferrer">@espacoteaclinica</a>
+                </p>
+              </div>
+            </div>
+
+            <div class="contact-actions">
+              <a
+                class="btn btn--primary"
+                id="contact-whatsapp-cta"
+                href="https://wa.me/5531995807949"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>Agendar pelo WhatsApp</span>
+              </a>
+              <a
+                class="btn btn--secondary"
+                id="contact-maps-cta"
+                href="https://www.google.com/maps/search/?api=1&query=R.+Ninico+Barbabela,+4+-+Centro,+Pedro+Leopoldo+-+MG,+33250-120"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+                </svg>
+                <span>Abrir rota no Google Maps</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="map-card reveal">
+            <iframe
+              src="https://maps.google.com/maps?q=R.+Ninico+Barbabela,+4+-+Centro,+Pedro+Leopoldo+-+MG,+33250-120&t=&z=16&ie=UTF8&iwloc=&output=embed"
+              title="Mapa de localização do Espaço TEA em Pedro Leopoldo - MG"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 6: Faça parte da nossa equipe -->
+    <section class="section section--soft careers-section" id="trabalhe-conosco" aria-labelledby="careers-title">
+      <div class="container">
+        <div class="careers-banner reveal">
+          <div>
+            <span class="careers-banner__eyebrow">Trabalhe Conosco</span>
+            <h2 class="careers-banner__title" id="careers-title">Faça parte da nossa equipe</h2>
+            <p class="careers-banner__text">
+              Você é profissional da saúde ou da educação e acredita em um cuidado acolhedor, técnico e colaborativo? Envie seu contato pelo nosso formulário.
+            </p>
+          </div>
+          <a
+            class="btn btn--subtle"
+            id="careers-form-cta"
+            href="https://docs.google.com/forms/d/e/1FAIpQLSeYfCjHqXIL2TJqslzUmz6IXdVyvpsWEDsKeFYMCezaWya_JQ/viewform?usp=publish-editor"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>Preencher formulário</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img
+            class="footer-brand__logo"
+            src="assets/logo-espaco-tea.png"
+            alt="Espaço TEA | Clínica de Desenvolvimento Humano"
+            width="800"
+            height="663"
+            loading="lazy"
+          >
+          <p class="footer-brand__desc">
+            Clínica de Desenvolvimento Humano com equipe multidisciplinar e cuidado humanizado para crianças, adolescentes e adultos.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navegação</h3>
+          <ul class="footer-links">
+            <li><a href="#nosso-cuidado">Nosso Cuidado</a></li>
+            <li><a href="#especialidades">Especialidades</a></li>
+            <li><a href="#duvidas">Dúvidas Frequentes</a></li>
+            <li><a href="#contato">Onde Estamos</a></li>
+            <li><a href="#trabalhe-conosco">Faça parte da equipe</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Contato e Endereço</h3>
+          <p class="footer-address">
+            R. Ninico Barbabela, 4 - Centro<br>
+            Pedro Leopoldo - MG, 33250-120
+          </p>
+          <ul class="footer-links" style="margin-top: 12px;">
+            <li>
+              <a href="https://wa.me/5531995807949" target="_blank" rel="noopener noreferrer">WhatsApp: (31) 99580-7949</a>
+            </li>
+            <li>
+              <a href="https://instagram.com/espacoteaclinica" target="_blank" rel="noopener noreferrer">Instagram: @espacoteaclinica</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> Espaço TEA | Clínica de Desenvolvimento Humano. Todos os direitos reservados.</p>
+        <p>Pedro Leopoldo - MG</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante discreto do WhatsApp -->
+  <a
+    class="floating-whatsapp"
+    id="floating-whatsapp"
+    href="https://wa.me/5531995807949"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Conversar com o Espaço TEA no WhatsApp"
+  >
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.79h-.01c-1.77 0-3.5-.48-5.02-1.38l-.36-.21-3.73.98 1-3.64-.24-.37A9.86 9.86 0 0 1 2.18 12c0-5.44 4.43-9.87 9.88-9.87 2.64 0 5.12 1.03 6.98 2.9a9.8 9.8 0 0 1 2.89 6.98c0 5.44-4.43 9.78-9.88 9.78m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.48-8.41"/>
+    </svg>
+    <span class="floating-whatsapp__label">Fale no WhatsApp</span>
+  </a>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
